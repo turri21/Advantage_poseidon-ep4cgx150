@@ -1,6 +1,6 @@
 -=(Poseidon notes)=-
 
-Advantage port from [Calypso FPGA](https://github.com/teiram) to Poseidon EP4CGX150
+Advantage port from [Calypso FPGA](https://github.com/teiram/calypso-ports) to Poseidon EP4CGX150
 
 ___
 # Information
