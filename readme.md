@@ -1,3 +1,8 @@
+-=(Poseidon notes)=-
+
+Advantage port from Calypso FPGA - https://github.com/teiram to Poseidon EP4CGX150
+
+___
 # Information
 North Star Advantage port. The Z80 runs the genuine boot PROM and the 8035 auxiliary
 processor runs the genuine keyboard/disk firmware (T48 core). The floppy controller
