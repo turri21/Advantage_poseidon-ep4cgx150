@@ -17,15 +17,6 @@ At the `LOAD SYSTEM` prompt press ENTER to boot from the disk.
 | LED | |
 |-----|-|
 | 0 | off while a ROM is downloading |
-| 1 | a disk image mounted |
-| 2 | drive motor on |
-| 3 | sector read completed |
-| 4 | read error: address byte rejected, field aborted or disk WAIT watchdog |
-| 5 | sector write committed |
-| 6 | sector being written back to the SD image |
-| 7 | aux processor running |
-
-LEDs 3-6 are stretched to ~100 ms.
 
 # Development
 * `doc/disk_protocol_findings.md`: disk protocol, as reverse engineered from the
